@@ -1,6 +1,6 @@
 # PotterVerse — Harry Potter Film Catalog
 
-[Live Demo](https://adaarmt.github.io/REPO-ADIN/)
+[Live Demo](https://adaarmt.github.io/PotterVerse/)
 
 A responsive web catalog showcasing all eight films in the *Harry Potter* series, built as one of my first frontend web development projects.
 
