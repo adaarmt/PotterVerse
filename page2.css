@@ -1,0 +1,147 @@
+:root {
+    --bg-color: #090d16;
+    --card-bg: #111827;
+    --accent-color: #d4af37;
+}
+#h1{
+     font-size: 20px;
+}
+.header{
+    background-color: #020013;
+    color: bisque;
+    width: 95%;
+    padding: 10px;
+    padding-left:50px;
+    padding-right:50px;
+    position: fixed;
+    align-items: center;
+    display: flex;
+    gap: 16px;
+    top: 0;
+    z-index: 1000;
+    justify-content: space-between;
+    background: transparent;
+    font-weight: 700;
+    font-size: 20px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+}
+.header>a{
+    color: bisque;
+    text-decoration: none;
+}
+body {
+    background-color: var(--bg-color);
+    color: #e5e7eb;
+    margin: 0;
+    text-align: center;
+}
+.container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--accent-color);
+    display: flex;
+    padding: 10px;
+    width: 900px;
+    border-radius: 8px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    
+}
+body.tema-1 {
+    --bg-color: #1A0E10;
+    --card-bg: #281518;
+    --accent-color: #EBA937;
+}
+body.tema-2 {
+    --bg-color: #0A1712;
+    --card-bg: #11261E;
+    --accent-color: #2ECC71;
+}
+body.tema-3{
+    --bg-color:#0b131e;
+    --card-bg: #132236;
+    --accent-color: #5BC0EB;
+}
+body.tema-4{
+    --bg-color: #17110A;
+    --card-bg: #261C10;
+    --accent-color: #FF9F1C;
+}
+body.tema-5{
+    --bg-color: #130D1F;
+    --card-bg: #1E1533;
+    --accent-color: #A855F7;
+}
+body.tema-6{
+    --bg-color: #0D1516;
+    --card-bg: #162426;
+    --accent-color: #56CFE1;
+}
+body.tema-7{
+    --bg-color: #111317;
+    --card-bg: #1C2026;
+    --accent-color: #94A3B8;
+}
+body.tema-8{
+    --bg-color: #1B0A0A;
+    --card-bg: #2B1010;
+    --accent-color: #EF4444;
+}
+.container>img{
+    width: 200px;
+    border-radius: 8px;
+}
+div.info2{
+   
+    border-radius: 8px;
+    flex-wrap: wrap;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    justify-content:center ;
+    width: auto;
+    display: flex; gap: 30px;
+}
+.hero-banner{
+    height: 400px;
+    background-size: cover;
+    background-position: center top;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 50px;
+    
+}
+#trailer{
+   display: inline-block; background-color: var(--accent-color); 
+   color: #111; 
+   padding: 10px 20px;
+   border-radius: 8px; 
+   text-decoration: none; 
+   font-weight: bold;
+   align-self: flex-start;
+   width: fit-content;
+   margin-bottom: 10px;
+
+}
+#title{
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+#soz{
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+#info{
+    text-align: left;
+    padding-left: 30px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    gap: 15px;
+}
+.info2 p{
+    --card-bg:
+    background-color: rgba(0, 0, 0, 0.35);
+    border: 1px solid var(--accent-color);
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin: 0;
+}
+#imdb{
+    color: var(--accent-color);
+    font-weight: bold;
+}
