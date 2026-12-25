@@ -1,3 +1,4 @@
+<img width="1917" height="972" alt="potterverse" src="https://github.com/user-attachments/assets/1f3ffaea-9792-4062-aade-a928963970c8" />
 # PotterVerse — Harry Potter Film Catalog
 
 [Live Demo](https://adaarmt.github.io/PotterVerse/)
